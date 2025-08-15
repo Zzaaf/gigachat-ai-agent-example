@@ -1,0 +1,25 @@
+{
+  "name": "gigachat-ai-agent-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test-agent.js",
+    "example": "node example-usage.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.3.50",
+    "@langchain/core": "^0.3.70",
+    "@langchain/openai": "^0.6.7",
+    "dotenv": "^17.2.1",
+    "gigachat": "^0.0.16",
+    "langchain": "^0.3.30",
+    "zod": "^4.0.17"
+  }
+}
